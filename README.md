@@ -264,8 +264,8 @@ Ideas and improvements are welcome!
 **Lokesh Kumar**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Lokesh--dev309-181717?style=for-the-badge&logo=github)](https://github.com/Lokesh-dev309)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokesh%20Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Lokesh-dev309)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokesh%20Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lokesh-kumar-1033b52b4/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-tau-lyart-96.vercel.app/)
 
 ⭐ **If you like BENCH, give it a star. It really helps!** ⭐
 
